@@ -1,0 +1,9 @@
+*.class
+*.exe
+*.o
+bin/
+obj/
+.vs/
+.settings/
+*.mdf
+*.ldf

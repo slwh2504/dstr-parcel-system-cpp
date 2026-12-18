@@ -1,0 +1,31 @@
+ActivityID,ParcelID,RequestID,ResourceID,ActivityType,DateTime,PreviousStatus,NewStatus,StaffID,Field,Reversed
+A0001,P0021,,,Parcel Registration,2026-10-21 10:15:00,None,Received,STF001,,no
+A0002,P0022,,,Parcel Registration,2026-10-21 10:40:21,None,Received,STF001,,no
+A0003,P0023,,,Parcel Registration,2026-10-21 11:05:09,None,Received,STF001,,no
+A0004,P0024,,,Parcel Registration,2026-10-21 11:30:48,None,Received,STF001,,no
+A0005,P0024,,,Cancellation,2026-10-21 12:00:00,Received,Cancelled,STF001,,no
+A0006,P0025,,,Parcel Registration,2026-10-21 13:12:33,None,Received,STF001,,no
+A0007,P0026,,,Parcel Registration,2026-10-21 13:50:02,None,Received,STF001,,no
+A0008,P0026,,,Status Change,2026-10-21 14:10:00,Received,On Hold,STF001,simple,no
+A0009,P0025,,,Status Change,2026-10-21 14:30:00,Received,Missing,STF001,simple,no
+A0010,P0021,,,Collection Confirmation,2026-10-21 15:30:00,Ready for Collection,Collected,STF001,,no
+A0011,P0022,,,Collection Confirmation,2026-10-21 16:05:00,Ready for Collection,Collected,STF001,,no
+A0012,P0023,,,Return Processing,2026-10-21 16:20:00,Processing,Returned,STF003,,no
+A0013,P0013,,,Parcel Registration,2026-10-22 14:20:00,None,Received,STF001,,no
+A0014,P0013,R0001,,Service Request Creation,2026-10-22 14:30:00,Received,Processing,STF002,None,no
+A0015,P0014,,,Parcel Registration,2026-10-22 14:35:10,None,Received,STF001,,no
+A0016,P0014,R0002,,Service Request Creation,2026-10-22 14:40:00,Received,Processing,STF002,None,no
+A0017,P0015,,,Parcel Registration,2026-10-22 15:02:44,None,Received,STF001,,no
+A0018,P0015,R0003,,Service Request Creation,2026-10-22 15:10:00,Received,Processing,STF002,None,no
+A0019,P0016,R0004,,Service Request Creation,2026-10-22 15:10:00,Received,Processing,STF002,None,no
+A0020,P0016,,,Parcel Registration,2026-10-22 15:10:30,None,Received,STF001,,no
+A0021,P0017,,,Parcel Registration,2026-10-22 15:42:18,None,Received,STF001,,no
+A0022,P0017,R0005,,Service Request Creation,2026-10-22 15:50:00,Received,Processing,STF002,None,no
+A0023,P0018,,,Parcel Registration,2026-10-22 16:05:55,None,Received,STF001,,no
+A0024,P0018,R0006,,Service Request Creation,2026-10-22 16:10:00,Received,Processing,STF002,None,no
+A0025,P0019,,,Parcel Registration,2026-10-22 16:30:12,None,Received,STF001,,no
+A0026,P0019,R0007,,Service Request Creation,2026-10-22 16:35:00,Received,Processing,STF002,None,no
+A0027,P0019,R0007,CC01,Resource Assignment,2026-10-22 16:40:00,Processing,Ready for Collection,STF002,,no
+A0028,P0020,,,Parcel Registration,2026-10-22 16:44:37,None,Received,STF001,,no
+A0029,P0020,R0008,,Service Request Creation,2026-10-22 16:50:00,Received,Processing,STF002,None,no
+A0030,P0020,R0008,DP01,Resource Assignment,2026-10-22 16:55:00,Processing,Out for Delivery,STF002,,no

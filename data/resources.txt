@@ -1,0 +1,9 @@
+ResourceID,ResourceType,Location,Status,TransactionsHandled
+CC01,Collection Counter,Counter A - Level 1 Lobby,Occupied,12
+CC02,Collection Counter,Counter B - Level 1 Lobby,Available,9
+CC03,Collection Counter,Counter C - Level 1 Lobby,Maintenance,4
+DD01,Delivery Desk,Delivery Desk - Block A,Available,7
+SC01,Special-Handling Counter,Secure Room - Block B,Available,5
+DP01,Delivery Personnel,Courier Ali,Occupied,15
+DP02,Delivery Personnel,Courier Wei,Available,11
+DP03,Delivery Personnel,Courier Ravi,Unavailable,6

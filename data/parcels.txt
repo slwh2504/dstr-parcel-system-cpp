@@ -1,0 +1,29 @@
+ParcelID,RecipientID,RecipientName,DeliveryCompany,ParcelType,ArrivalDateTime,Status,Service
+P0001,TP012345,Ong Yan Han,J&T Express,Standard Parcel,2026-10-23 08:05:11,Received,None
+P0002,TP023456,Aisyah binti Rahman,Pos Laju,Document,2026-10-23 08:12:40,Received,None
+P0003,TP034567,Lim Wei Jie,Shopee Xpress,Fragile Parcel,2026-10-23 08:20:03,Received,None
+P0004,ST000123,Dr. Kumar a/l Raj,DHL Express,Large Parcel,2026-10-23 08:31:27,Received,None
+P0005,TP045678,Nur Aina Sofea,GDex,Standard Parcel,2026-10-23 08:44:52,Received,None
+P0006,TP056789,Tan Mei Ling,Ninja Van,Special Handling Parcel,2026-10-23 08:55:19,Received,None
+P0007,TP067890,Muhammad Haziq,J&T Express,Standard Parcel,2026-10-23 09:02:08,Received,None
+P0008,TP078901,Chong Jia Hao,Shopee Xpress,Document,2026-10-23 09:10:33,Received,None
+P0009,ST000456,Puan Siti Zainab,Pos Laju,Fragile Parcel,2026-10-23 09:18:45,Received,None
+P0010,TP089012,Priya a/p Nair,DHL Express,Standard Parcel,2026-10-23 09:25:16,Received,None
+P0011,TP090123,Ahmad Firdaus,GDex,Large Parcel,2026-10-23 09:37:59,Received,None
+P0012,TP101234,Lee Xin Yi,Ninja Van,Special Handling Parcel,2026-10-23 09:48:21,Received,None
+P0027,TP256789,Vincent Lau,DHL Express,Standard Parcel,2026-10-21 14:25:40,Pending,None
+P0028,TP267890,Amirul Hakim,GDex,Document,2026-10-21 14:55:16,Received,None
+P0013,TP112345,Wong Kai Xuan,DHL Express,Special Handling Parcel,2026-10-22 14:20:00,Processing,Special Handling
+P0014,TP123456,Farah Nabilah,Pos Laju,Standard Parcel,2026-10-22 14:35:10,Processing,Return to Sender
+P0015,TP134567,Rajesh Kumar,J&T Express,Large Parcel,2026-10-22 15:02:44,Processing,Campus Delivery
+P0016,TP145678,Chew Li Ying,Shopee Xpress,Standard Parcel,2026-10-22 15:10:30,Processing,Campus Delivery
+P0017,TP156789,Hafiz bin Ismail,GDex,Document,2026-10-22 15:42:18,Processing,Recipient Collection
+P0018,TP167890,Grace Tan,Ninja Van,Fragile Parcel,2026-10-22 16:05:55,Processing,Re-delivery
+P0019,TP178901,Zulkifli Hassan,J&T Express,Standard Parcel,2026-10-22 16:30:12,Ready for Collection,Recipient Collection
+P0020,TP189012,Nurul Izzati,Pos Laju,Large Parcel,2026-10-22 16:44:37,Out for Delivery,Campus Delivery
+P0021,TP190123,Daniel Lim,DHL Express,Standard Parcel,2026-10-21 10:15:00,Collected,None
+P0022,TP201234,Siti Aminah,GDex,Document,2026-10-21 10:40:21,Collected,None
+P0023,TP212345,Kevin Ooi,Shopee Xpress,Standard Parcel,2026-10-21 11:05:09,Returned,None
+P0024,TP223456,Yap Zi Qian,Ninja Van,Fragile Parcel,2026-10-21 11:30:48,Cancelled,None
+P0025,TP234567,Abdul Rahim,J&T Express,Large Parcel,2026-10-21 13:12:33,Missing,None
+P0026,TP245678,Cheah Pei Shan,Pos Laju,Special Handling Parcel,2026-10-21 13:50:02,On Hold,None

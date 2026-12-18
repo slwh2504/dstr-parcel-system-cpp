@@ -1,0 +1,9 @@
+RequestID,ParcelID,ServiceType,RequestDateTime,Status,ResourceID
+R0001,P0013,Special Handling,2026-10-22 14:30:00,Pending,
+R0002,P0014,Return to Sender,2026-10-22 14:40:00,Pending,
+R0003,P0015,Campus Delivery,2026-10-22 15:10:00,Pending,
+R0004,P0016,Campus Delivery,2026-10-22 15:10:00,Pending,
+R0005,P0017,Recipient Collection,2026-10-22 15:50:00,Pending,
+R0006,P0018,Re-delivery,2026-10-22 16:10:00,Pending,
+R0007,P0019,Recipient Collection,2026-10-22 16:35:00,Processing,CC01
+R0008,P0020,Campus Delivery,2026-10-22 16:50:00,Processing,DP01
